@@ -28,7 +28,7 @@ jobs:
   build-db:
     runs-on: [self-hosted, linux, taco-platform]
     steps:
-      - uses: actions/checkout@v6
+      - uses: actions/checkout@v7
 
       - uses: actions/setup-go@v6
         with:
@@ -95,7 +95,7 @@ jobs:
     needs: build-db
     runs-on: [self-hosted, linux, taco-platform]
     steps:
-      - uses: actions/checkout@v6
+      - uses: actions/checkout@v7
 
       - name: Set tags
         run: |
